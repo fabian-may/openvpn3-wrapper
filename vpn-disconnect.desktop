@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=VPN Disconnect
+GenericName=VPN Disconnect
+Comment=Terminate OpenVPN3 SAML connection
+Exec=%h/.local/bin/vpn.sh disconnect
+Icon=network-vpn-disconnected
+Terminal=false
+Categories=Network;
+Keywords=vpn;openvpn;disconnect;
+StartupNotify=false

@@ -1,0 +1,5 @@
+# Ignore local .ovpn profiles — may contain sensitive server/cert data
+*.ovpn
+
+# macOS metadata
+.DS_Store

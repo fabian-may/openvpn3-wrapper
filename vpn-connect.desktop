@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=VPN Connect
+GenericName=VPN Connect
+Comment=Establish OpenVPN3 SAML connection
+Exec=%h/.local/bin/vpn.sh connect
+Icon=network-vpn
+Terminal=false
+Categories=Network;
+Keywords=vpn;openvpn;connect;
+StartupNotify=false
